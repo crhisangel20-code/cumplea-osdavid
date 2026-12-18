@@ -4,127 +4,348 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>David Gómez cumple 59 años</title>
-<meta name="claude:search" content="Invitación web animada de cumpleaños para David Gómez, que cumple 59 años el 19 de diciembre de 2026 a las 20:00. Se abre como un sobre y muestra globos dorados, estrellas, confeti, la fecha, la hora y un botón al mapa. Diseño elegante en celeste y dorado.">
-<meta property="og:title" content="¡David cumple 59 años! Estás invitado">
-<meta property="og:description" content="Sábado 19 de diciembre · 20:00 h. Te esperamos para celebrar.">
+<meta name="claude:search" content="Invitación web formal de cumpleaños para David Gómez, que cumple 59 años el 19 de diciembre de 2026 a las 20:00. Se abre como un sobre azul marino y muestra una tarjeta ejecutiva con medallón dorado, marco ornamental, fecha, hora y botón al mapa.">
+<meta name="description" content="Sábado 19 de diciembre · 20:00 h. Te esperamos para celebrar los 59 años de David.">
+<meta property="og:title" content="David Gómez · 59 años · Estás invitado">
+<meta property="og:description" content="Sábado 19 de diciembre · 20:00 h. Toca para abrir tu invitación.">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
 <meta property="og:url" content="https://TU_USUARIO.github.io/TU_REPO/">
 <meta property="og:image" content="https://TU_USUARIO.github.io/TU_REPO/vista-whatsapp.png">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Invitación al cumpleaños número 59 de David Gómez, sábado 19 de diciembre a las 20:00">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="David Gómez · 59 años · Estás invitado">
+<meta name="twitter:image" content="https://TU_USUARIO.github.io/TU_REPO/vista-whatsapp.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
-:root{--oro:#b8861f;--oro-c:#f4cf68;--azul:#12395c;--cel:#6cc0ec;--hielo:#f2faff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{
+  --n:#0c2442;
+  --n2:#133660;
+  --o:#c9a24b;
+  --oc:#f1d98b;
+  --iv:#f7f1e1;
+  --cel:#8fc4e8;
+  --ink:#102a47;
+  --ink2:#1e3f63;
+  --ink3:#3e5b78;
+  --dg:#7a5a16;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px)
+}
 *,*::before,*::after{box-sizing:inherit}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;font-family:Poppins,system-ui,sans-serif;color:var(--azul);background:linear-gradient(180deg,#f7fcff,#cfeaf9);overflow-x:hidden}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  margin:0;
+  font-family:Poppins,system-ui,sans-serif;
+  color:var(--ink);
+  background-color:#d7e8f5;
+  background-image:
+    linear-gradient(rgba(255,255,255,.28), rgba(255,255,255,.08)),
+    url('fondo.jpg');
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+  overflow-x:hidden
+}
 body:not(.on){overflow:hidden;height:100%}
-html{height:100%}
-.top{background:linear-gradient(135deg,#fff3c4,var(--oro-c),var(--oro));-webkit-background-clip:text;background-clip:text;color:transparent}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.gold{
+  background:linear-gradient(100deg,#7a5a16 20%,#b58a2c 40%,#f1d98b 50%,#7a5a16 70%) 150%/260% 100%;
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+  animation:sh 7s linear infinite
+}
+@keyframes sh{to{background-position:-60% 0}}
+
 /* sobre */
-.intro{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;background:linear-gradient(180deg,#f7fcff,#bfe3f6);transition:opacity .8s,transform .8s}
+.intro{
+  position:fixed;
+  inset:0;
+  z-index:20;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:30px;
+  color:var(--iv);
+  background:
+    linear-gradient(rgba(7,23,41,.55), rgba(7,23,41,.78)),
+    url('fondo.jpg') center/cover no-repeat;
+  background-color:#071729;
+  transition:opacity .8s,transform .8s
+}
 .intro.leave{opacity:0;transform:scale(1.06)}
 .intro.gone{display:none}
-.kick{font-size:.85rem;letter-spacing:.3em;color:var(--oro);font-weight:600;margin:0}
-.env{position:relative;width:min(340px,82vw);aspect-ratio:3/2;border:1px solid var(--oro-c);border-radius:12px;background:#e3f3fc;animation:bob 3s ease-in-out infinite}
-.flap{position:absolute;inset:0 0 auto 0;height:58%;background:#cbe8f8;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .9s ease,opacity .4s .6s;z-index:2}
-.seal{position:absolute;left:50%;top:58%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--oro);color:#fff;border:3px solid #fff;display:grid;place-items:center;font-weight:600;z-index:3;transition:transform .5s,opacity .5s;animation:pulse 1.6s ease-in-out infinite}
+.kick{font-size:.8rem;letter-spacing:.35em;color:var(--oc);font-weight:600;margin:0}
+.env{
+  position:relative;
+  width:min(340px,82vw);
+  aspect-ratio:3/2;
+  border:1px solid var(--o);
+  border-radius:6px;
+  background:var(--n2);
+  animation:bob 3s ease-in-out infinite;
+  box-shadow:0 20px 40px rgba(0,0,0,.4)
+}
+.env::before{content:"";position:absolute;inset:7px;border:1px solid rgba(201,162,75,.45);border-radius:3px}
+.flap{
+  position:absolute;
+  inset:0 0 auto 0;
+  height:58%;
+  background:#1b4574;
+  clip-path:polygon(0 0,100% 0,50% 100%);
+  transform-origin:top;
+  transition:transform .9s ease,opacity .4s .6s;
+  z-index:2
+}
+.seal{
+  position:absolute;
+  left:50%;
+  top:58%;
+  width:60px;
+  height:60px;
+  margin:-30px 0 0 -30px;
+  border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,var(--oc),var(--o));
+  color:var(--n);
+  box-shadow:0 0 0 3px var(--n),0 0 0 4px var(--o);
+  display:grid;
+  place-items:center;
+  font:600 1.5rem "Cormorant Garamond",serif;
+  z-index:3;
+  transition:transform .5s,opacity .5s;
+  animation:pulse 1.8s ease-in-out infinite
+}
 .opening .flap{transform:rotateX(180deg);opacity:0}
 .opening .seal{transform:scale(0);opacity:0;animation:none}
 .opening .env{animation:none;transform:translateY(40px) scale(.9);transition:transform 1s .5s}
-.btn{display:inline-block;padding:16px 36px;border:2px solid var(--oro);background:var(--oro);color:#fff;font:600 1.05rem Poppins,sans-serif;border-radius:999px;cursor:pointer;text-decoration:none;transition:transform .2s}
-.btn:hover{transform:scale(1.04)}
-.btn:focus-visible{outline:3px solid var(--azul);outline-offset:3px}
+.btn{
+  display:inline-block;
+  padding:15px 38px;
+  border:1px solid #8a6a1f;
+  background:linear-gradient(135deg,var(--oc),var(--o) 55%,#a97c22);
+  color:var(--n);
+  font:600 .95rem Poppins,sans-serif;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  border-radius:2px;
+  cursor:pointer;
+  text-decoration:none;
+  transition:transform .2s,box-shadow .2s
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(201,162,75,.45)}
+.btn:focus-visible{outline:3px solid var(--cel);outline-offset:3px}
+
 /* invitación */
-main{opacity:0;visibility:hidden;position:relative;max-width:640px;margin:0 auto;text-align:center;padding:0 22px 70px;transition:opacity 1s}
+main{
+  position:relative;
+  z-index:1;
+  opacity:0;
+  visibility:hidden;
+  max-width:640px;
+  margin:0 auto;
+  text-align:center;
+  padding:22px 14px 60px;
+  color:var(--ink);
+  transition:opacity 1s
+}
 .on main{opacity:1;visibility:visible}
-.r{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s;transition-delay:calc(var(--i,0)*.15s)}
+.r{opacity:0;transform:translateY(18px);transition:opacity .9s,transform .9s;transition-delay:calc(var(--i,0)*.15s)}
 .r.v{opacity:1;transform:none}
-.hero{position:relative;height:300px;margin:0 -22px}
-.num{position:absolute;top:56px;width:128px;height:160px;border-radius:50% 50% 48% 48%/55% 55% 45% 45%;background:radial-gradient(circle at 32% 28%,#fff3c4,var(--oro-c) 40%,var(--oro));display:grid;place-items:center;font:5.4rem Anton,sans-serif;color:#fff;text-shadow:0 2px 6px rgba(120,80,0,.5);animation:bob 4s ease-in-out infinite;box-shadow:inset -8px -10px 18px rgba(120,80,0,.25)}
-.num::after{content:"";position:absolute;left:50%;top:100%;width:1.5px;height:80px;background:var(--oro)}
-.n5{left:calc(50% - 138px);transform:rotate(-7deg)}
-.n9{left:calc(50% + 10px);transform:rotate(7deg);animation-delay:-2s}
-.bal{position:absolute;width:46px;height:58px;border-radius:50% 50% 48% 48%;background:radial-gradient(circle at 30% 28%,#fff,var(--cel));animation:bob 5s ease-in-out infinite}
-.bal::after{content:"";position:absolute;left:50%;top:100%;width:1px;height:60px;background:var(--cel)}
-.st{position:absolute;width:30px;height:30px;color:var(--oro-c);animation:tw 2.4s ease-in-out infinite}
-.eyebrow{font-size:.8rem;letter-spacing:.3em;font-weight:600;color:#3f87b5;margin:0}
-h1{font:clamp(4.2rem,22vw,7rem)/.95 Anton,Impact,sans-serif;margin:14px 0 6px;text-transform:uppercase}
-.sub{font-weight:600;letter-spacing:.35em;font-size:.95rem;margin:0}
-.msg{font-size:1.1rem;line-height:1.7;max-width:34ch;margin:28px auto;font-weight:300}
-hr{width:80px;border:0;height:2px;background:var(--oro);margin:34px auto}
-h2{font:clamp(2.2rem,11vw,3.4rem)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;margin:12px 0 26px}
-.cd{font:1.7rem Anton,sans-serif;color:var(--oro);text-transform:uppercase;min-height:2rem;margin:0 0 24px}
-.cols{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:0;margin-bottom:36px}
-.cols div{padding:0 10px;border-left:1px solid var(--oro-c)}
+
+.card{
+  position:relative;
+  padding:74px 24px 70px;
+  overflow:hidden;
+  isolation:isolate;
+  border:1px solid rgba(201,162,75,.9);
+  border-radius:6px;
+  background:
+    radial-gradient(circle, rgba(201,162,75,.10) 1px, transparent 1.5px) 0 0/20px 20px,
+    linear-gradient(180deg, rgba(255,255,255,.62), rgba(247,241,225,.45));
+  -webkit-backdrop-filter:blur(1.2px);
+  backdrop-filter:blur(1.2px);
+  box-shadow:0 24px 50px rgba(12,36,66,.25), inset 0 0 0 1px rgba(255,255,255,.4)
+}
+.card::before{content:"";position:absolute;inset:9px;border:1px solid rgba(201,162,75,.75);pointer-events:none;z-index:2}
+.card::after{content:"";position:absolute;inset:15px;border:1px solid rgba(201,162,75,.35);pointer-events:none;z-index:2}
+.card>*{position:relative;z-index:1}
+.card>.k{position:absolute;width:64px;height:64px;color:#b58a2c;z-index:3}
+.k1{top:11px;left:11px}
+.k2{top:11px;right:11px;transform:scaleX(-1)}
+.k3{bottom:11px;left:11px;transform:scaleY(-1)}
+.k4{bottom:11px;right:11px;transform:scale(-1)}
+.card>.band{
+  position:absolute;
+  left:84px;
+  right:84px;
+  height:14px;
+  z-index:1;
+  opacity:.85;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14'%3E%3Cpath d='M14 1l12 6-12 6L2 7z' fill='none' stroke='%23c9a24b'/%3E%3Ccircle cx='14' cy='7' r='1.5' fill='%23f1d98b'/%3E%3C/svg%3E") repeat-x center
+}
+.b1{top:24px}
+.b2{bottom:24px}
+
+.med{display:block;width:min(300px,86%);height:auto;margin:0 auto 6px;overflow:visible}
+.st{position:absolute;width:20px;height:20px;color:#b58a2c;animation:tw 2.8s ease-in-out infinite}
+
+.eyebrow{font:italic 500 1.35rem/1.3 "Cormorant Garamond",serif;color:#2e5f8a;margin:0}
+h1{font:600 clamp(3.2rem,15vw,5.4rem)/1.02 "Cormorant Garamond",serif;letter-spacing:.14em;margin:14px 0 8px;padding-left:.14em;text-transform:uppercase}
+.sub{font:500 1.05rem Poppins,sans-serif;letter-spacing:.38em;color:var(--dg);margin:0;text-transform:uppercase;font-size:.85rem}
+.orn{display:flex;align-items:center;gap:14px;width:min(320px,80%);margin:34px auto;color:#b58a2c}
+.orn i{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--o))}
+.orn i:last-child{transform:scaleX(-1)}
+.orn svg{width:46px;height:46px;flex:none}
+.msg{font:italic 500 1.45rem/1.5 "Cormorant Garamond",serif;max-width:26ch;margin:0 auto;color:#17395c}
+h2{font:500 clamp(2.2rem,10vw,3.1rem)/1.1 "Cormorant Garamond",serif;margin:10px 0 6px;color:var(--n)}
+.cd{font:italic 500 1.35rem "Cormorant Garamond",serif;color:var(--dg);min-height:1.8rem;margin:0 0 26px}
+.cols{display:grid;grid-template-columns:1fr 1fr 1.3fr;margin:0 -6px 38px}
+.cols div{padding:4px 8px;border-left:1px solid rgba(201,162,75,.55)}
 .cols div:first-child{border:0}
-.big{font:clamp(1.6rem,7vw,2.3rem)/1.05 Anton,sans-serif;color:var(--oro);margin:0}
-.small{font-size:.85rem;margin:8px 0 0;font-weight:300}
-.lab{font-size:.7rem;letter-spacing:.25em;color:#3f87b5;font-weight:600;margin:0 0 4px}
+.ic{width:28px;height:28px;color:#b58a2c;margin:0 auto 10px;display:block}
+.lab{font-size:.65rem;letter-spacing:.28em;color:#2e5f8a;font-weight:600;margin:0 0 6px;text-transform:uppercase}
+.big{font:600 clamp(1.35rem,6vw,1.9rem)/1.1 "Cormorant Garamond",serif;color:var(--dg);margin:0}
+.small{font-size:.78rem;margin:8px 0 0;font-weight:300;color:var(--ink3);line-height:1.5}
+.mono{width:74px;height:74px;margin:44px auto 0;display:block}
+
 .conf{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
-.conf i{position:absolute;top:-20px;width:9px;height:14px;opacity:.9;animation:fall linear infinite}
-@keyframes bob{50%{transform:translateY(-12px)}}
-@keyframes pulse{50%{transform:scale(1.1)}}
+.conf i{position:absolute;top:-12px;border-radius:50%;opacity:.8;animation:fall linear infinite}
+
+@keyframes bob{50%{transform:translateY(-10px)}}
+@keyframes pulse{50%{transform:scale(1.08)}}
 @keyframes tw{50%{transform:scale(.4) rotate(40deg);opacity:.3}}
-@keyframes fall{to{transform:translateY(105vh) rotate(540deg)}}
-.n5{animation-name:bob5}.n9{animation-name:bob9}
-@keyframes bob5{50%{transform:rotate(-7deg) translateY(-12px)}}
-@keyframes bob9{50%{transform:rotate(7deg) translateY(-12px)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.r{opacity:1;transform:none}.conf{display:none}}
+@keyframes fall{to{transform:translateY(105vh)}}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .r{opacity:1;transform:none}
+  .conf{display:none}
+  .gold{background-position:50% 0}
+}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute"><symbol id="s" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12C7 11 11 7 12 0z"/></symbol></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3c4"/>
+      <stop offset=".5" stop-color="#e2bd62"/>
+      <stop offset="1" stop-color="#a97c22"/>
+    </linearGradient>
+    <linearGradient id="gd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7a5a16"/>
+      <stop offset=".5" stop-color="#c9a24b"/>
+      <stop offset="1" stop-color="#5e4410"/>
+    </linearGradient>
+  </defs>
+  <symbol id="s" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12C7 11 11 7 12 0z"/></symbol>
+  <symbol id="k" viewBox="0 0 64 64"><path d="M3 63V24Q3 3 24 3H63" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 63V28Q12 12 28 12H63" fill="none" stroke="currentColor" stroke-width=".8"/><path d="M22 22c0-9 9-13 16-9-7-1-11 3-11 8s5 9 11 7c-6 6-16 1-16-6z" fill="currentColor"/><circle cx="3" cy="3" r="3.5" fill="currentColor"/></symbol>
+</svg>
 
 <section class="intro" id="intro">
   <p class="kick">TIENES UNA INVITACIÓN</p>
   <div class="env"><div class="flap"></div><div class="seal">59</div></div>
   <button class="btn" id="open" type="button">Abrir invitación</button>
 </section>
-
 <div class="conf" id="conf" aria-hidden="true"></div>
 
 <main>
-  <div class="hero" aria-hidden="true">
-    <div class="bal" style="left:6%;top:30px"></div><div class="bal" style="left:84%;top:50px;animation-delay:-2s"></div>
-    <div class="bal" style="left:18%;top:150px;animation-delay:-1s;transform:scale(.8)"></div><div class="bal" style="left:74%;top:160px;animation-delay:-3s;transform:scale(.8)"></div>
-    <div class="num n5">5</div><div class="num n9">9</div>
-    <svg class="st" style="left:12%;top:10px"><use href="#s"/></svg><svg class="st" style="left:45%;top:6px;animation-delay:-1s"><use href="#s"/></svg>
-    <svg class="st" style="left:88%;top:14px;animation-delay:-.5s"><use href="#s"/></svg><svg class="st" style="left:30%;top:230px;animation-delay:-1.5s"><use href="#s"/></svg>
-    <svg class="st" style="left:66%;top:240px;animation-delay:-2s"><use href="#s"/></svg>
-  </div>
+ <article class="card">
+  <svg class="k k1" aria-hidden="true"><use href="#k"/></svg><svg class="k k2" aria-hidden="true"><use href="#k"/></svg>
+  <svg class="k k3" aria-hidden="true"><use href="#k"/></svg><svg class="k k4" aria-hidden="true"><use href="#k"/></svg>
+  <div class="band b1" aria-hidden="true"></div><div class="band b2" aria-hidden="true"></div>
 
-  <p class="eyebrow r" style="--i:1">CUMPLEAÑOS · DICIEMBRE 2026</p>
-  <h1 class="top r" style="--i:2">David<br>Gómez</h1>
-  <p class="sub r" style="--i:3">CUMPLE 59 AÑOS</p>
-  <p class="msg r" style="--i:4">Cada año merece una celebración, y este más. Te espero para brindar, reír y compartir esta noche conmigo.</p>
-  <hr class="r">
+  <svg class="med" id="med" viewBox="0 0 300 250" role="img" aria-label="59 años"></svg>
+  <svg class="st" style="left:14%;top:120px"><use href="#s"/></svg><svg class="st" style="left:82%;top:96px;animation-delay:-1s"><use href="#s"/></svg>
+  <svg class="st" style="left:22%;top:205px;animation-delay:-2s;width:14px;height:14px"><use href="#s"/></svg><svg class="st" style="left:76%;top:200px;animation-delay:-1.5s;width:14px;height:14px"><use href="#s"/></svg>
 
-  <p class="eyebrow r">LA CITA</p>
-  <h2 class="r" style="--i:1">Nos vemos el 19 de diciembre</h2>
+  <p class="eyebrow r" style="--i:1">Con gran alegría te invito a celebrar</p>
+  <h1 class="gold r" style="--i:2">David<br>Gómez</h1>
+  <p class="sub r" style="--i:3">Mi cumpleaños número 59</p>
+
+  <div class="orn r" aria-hidden="true"><i></i>
+    <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><g transform="rotate(-16 16 44)"><path d="M9 6h14l-2 17a5 5 0 0 1-10 0z" fill="rgba(241,217,139,.18)"/><path d="M16 28v16M9 45h14"/></g><g transform="rotate(16 32 44)"><path d="M25 6h14l-2 17a5 5 0 0 1-10 0z" fill="rgba(241,217,139,.18)"/><path d="M32 28v16M25 45h14"/></g><use href="#s" x="19" y="0" width="10" height="10" fill="currentColor" stroke="none"/></svg>
+  <i></i></div>
+
+  <p class="msg r">Cada año merece una celebración, y este más. Te espero para brindar, reír y compartir esta noche conmigo.</p>
+
+  <div class="orn r" aria-hidden="true"><i></i><svg viewBox="0 0 24 24" style="width:20px;height:20px"><use href="#s"/></svg><i></i></div>
+
+  <p class="lab r">La cita</p>
+  <h2 class="r">Sábado 19 de diciembre</h2>
   <p class="cd r" id="cd"></p>
   <div class="cols r">
-    <div><p class="big">19 DIC</p><p class="small">Sábado,<br>diciembre 2026</p></div>
-    <div><p class="big">8:00 P.M.</p><p class="small">Puntual para<br>la celebración</p></div>
-    <div><p class="lab">LUGAR</p><p class="big">CASA DE DAVID</p><p class="small">Toca el botón para llegar</p></div>
+    <div>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+      <p class="lab">Fecha</p><p class="big">19 · 12 · 2026</p><p class="small">Sábado</p>
+    </div>
+    <div>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+      <p class="lab">Hora</p><p class="big">20:00 h</p><p class="small">Puntual para<br>la celebración</p>
+    </div>
+    <div>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+      <p class="lab">Lugar</p><p class="big">Casa de David</p><p class="small">Toca el botón<br>para llegar</p>
+    </div>
   </div>
-  <a class="btn r" href="https://maps.app.goo.gl/u6RqywMBfTK9FmMb7" target="_blank" rel="noopener">Ver ubicación en el mapa</a>
+  <a class="btn r" href="https://maps.app.goo.gl/u6RqywMBfTK9FmMb7" target="_blank" rel="noopener">Ver ubicación</a>
+
+  <svg class="mono" viewBox="0 0 80 80" aria-hidden="true">
+    <path d="M40 4 76 40 40 76 4 40z" fill="none" stroke="url(#gd)" stroke-width="1.5"/>
+    <path d="M40 12 68 40 40 68 12 40z" fill="none" stroke="url(#gd)" stroke-width=".8"/>
+    <text x="40" y="48" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="24" font-weight="600" fill="url(#gd)">DG</text>
+  </svg>
+ </article>
 </main>
 
 <script>
 const $=s=>document.querySelector(s);
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}}),{threshold:.15});
+
 $('#open').onclick=()=>{
-  const i=$('#intro');i.classList.add('opening');
+  const i=$('#intro');
+  i.classList.add('opening');
   setTimeout(()=>i.classList.add('leave'),1500);
-  setTimeout(()=>{i.classList.add('gone');document.body.classList.add('on');document.querySelectorAll('.r').forEach(e=>io.observe(e))},2300);
+  setTimeout(()=>{
+    i.classList.add('gone');
+    document.body.classList.add('on');
+    document.querySelectorAll('.r').forEach(e=>io.observe(e))
+  },2300)
 };
-const c=$('#conf'),cols=['#f4cf68','#b8861f','#6cc0ec','#ffffff','#9bd5f2'];
-for(let k=0;k<26;k++){const s=document.createElement('i');s.style.cssText=`left:${Math.random()*100}%;background:${cols[k%5]};animation-duration:${6+Math.random()*7}s;animation-delay:${-Math.random()*12}s;border-radius:${k%3?'2px':'50%'}`;c.appendChild(s)}
+
+/* polvo dorado */
+const c=$('#conf');
+for(let k=0;k<22;k++){
+  const s=document.createElement('i'),z=2+Math.random()*3;
+  s.style.cssText=`left:${Math.random()*100}%;width:${z}px;height:${z}px;background:${k%3?'#f1d98b':'#8fc4e8'};animation-duration:${9+Math.random()*9}s;animation-delay:${-Math.random()*16}s`;
+  c.appendChild(s)
+}
+
+/* medallón: rayos, anillos y laureles */
+let h='',cx=150,cy=132,P=(a,r)=>[cx+r*Math.cos(a),cy+r*Math.sin(a)];
+for(let k=0;k<48;k++){
+  const a=k*Math.PI/24,[x1,y1]=P(a,92),[x2,y2]=P(a,k%2?104:116);
+  h+=`<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#c9a24b" stroke-width="${k%2?.8:1.4}"/>`
+}
+h+=`<circle cx="${cx}" cy="${cy}" r="86" fill="none" stroke="#c9a24b" stroke-width=".8"/><circle cx="${cx}" cy="${cy}" r="76" fill="#0a1d37" stroke="url(#g)" stroke-width="3"/><circle cx="${cx}" cy="${cy}" r="68" fill="none" stroke="#c9a24b" stroke-width=".8"/>`;
+for(const sd of[-1,1])for(let k=0;k<9;k++){
+  const a=Math.PI/2+sd*(.35+k*.2),[x,y]=P(a,84),rot=a*180/Math.PI+(sd>0?0:180);
+  h+=`<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="9" ry="3.2" transform="rotate(${(rot+sd*28).toFixed(0)} ${x.toFixed(1)} ${y.toFixed(1)})" fill="url(#g)" opacity=".9"/>`
+}
+h+=`<text x="150" y="${cy+22}" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="68" font-weight="600" fill="url(#g)">59</text><text x="150" y="${cy+44}" text-anchor="middle" font-family="Poppins,sans-serif" font-size="9" letter-spacing="5" fill="#f1d98b">AÑOS</text>`;
+$('#med').innerHTML=h;
+
 const t=new Date(2026,11,19),n=new Date(),d=Math.round((t-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
-$('#cd').textContent=d===0?'¡Es hoy! Te espero.':d===1?'¡Mañana es la fiesta!':d>1?'¡Faltan '+d+' días!':'';
+$('#cd').textContent=d===0?'Hoy es el día. Te espero.':d===1?'Mañana es la celebración':d>1?'Faltan '+d+' días':'';
 </script>
 </body>
 </html>
