@@ -194,10 +194,7 @@ body:not(.on){overflow:hidden;height:100%}
   background:linear-gradient(155deg,rgba(255,255,255,.12),transparent 45%);
   pointer-events:none
 }
-.fold{
-  position:absolute;
-  inset:0
-}
+.fold{position:absolute;inset:0}
 .fold-left{
   background:linear-gradient(135deg,#184373 0%,#12335b 100%);
   clip-path:polygon(0 0,53% 50%,0 100%);
@@ -404,7 +401,7 @@ h2{
   text-shadow:0 1px 0 #fff, 0 0 8px rgba(255,255,255,.95)
 }
 
-.cols{display:grid;grid-template-columns:1fr 1fr 1.25fr;margin:0 -4px 28px}
+.cols{display:grid;grid-template-columns:1fr 1fr 1.35fr;margin:0 -4px 28px}
 .cols div{padding:2px 6px;border-left:1.5px solid rgba(184,134,27,.65)}
 .cols div:first-child{border:0}
 .ic{width:28px;height:28px;color:#8a5600;margin:0 auto 8px;display:block;filter:drop-shadow(0 1px 0 #fff)}
@@ -418,7 +415,7 @@ h2{
   text-shadow:0 1px 0 #fff, 0 0 6px rgba(255,255,255,.9)
 }
 .big{
-  font:700 clamp(1.3rem, 4.8vw, 1.95rem)/1.12 "Cormorant Garamond",serif;
+  font:700 clamp(1.25rem, 4.4vw, 1.85rem)/1.12 "Cormorant Garamond",serif;
   color:#071c36;
   text-shadow:0 1px 0 #fff, 0 0 10px rgba(255,255,255,.95);
   margin:0
@@ -472,7 +469,6 @@ h2{
   <div class="env-scene" id="envScene" role="button" tabindex="0" aria-label="Sobre de invitación">
     <div class="env-back"></div>
 
-    <!-- Tarjeta interior que sale al abrir el sobre -->
     <div class="env-card">
       <span class="mini-k">Invitación especial</span>
       <span class="mini-name">David Gómez</span>
@@ -480,19 +476,16 @@ h2{
       <span class="mini-sub">59 años · 19·12·2026</span>
     </div>
 
-    <!-- Bolsillo frontal del sobre -->
     <div class="env-pocket">
       <div class="fold fold-left"></div>
       <div class="fold fold-right"></div>
       <div class="fold fold-bottom"></div>
     </div>
 
-    <!-- Solapa superior 3D -->
     <div class="env-flap">
       <div class="env-flap-inner"></div>
     </div>
 
-    <!-- Sello dorado -->
     <div class="seal">DG</div>
   </div>
 
@@ -535,7 +528,7 @@ h2{
     </div>
     <div>
       <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
-      <p class="lab">Lugar</p><p class="big">Casa de David</p><p class="small">Toca el botón<br>para llegar</p>
+      <p class="lab">Lugar</p><p class="big">Barrio San Antonio</p><p class="small">Toca el botón<br>para llegar</p>
     </div>
   </div>
   <a class="btn r" href="https://maps.app.goo.gl/u6RqywMBfTK9FmMb7" target="_blank" rel="noopener">Ver ubicación</a>
@@ -560,7 +553,6 @@ function openInvite(){
   const intro=$('#intro');
   intro.classList.add('opening');
 
-  // El sobre abre la solapa, sale la tarjeta y luego se desvanece
   setTimeout(()=>{
     intro.classList.add('leave');
   },1650);
@@ -579,7 +571,6 @@ $('#envScene').addEventListener('keydown', e=>{
   if(e.key==='Enter' || e.key===' '){e.preventDefault();openInvite()}
 });
 
-/* Polvo dorado */
 const c=$('#conf');
 for(let k=0;k<22;k++){
   const s=document.createElement('i'),z=2+Math.random()*3;
@@ -587,7 +578,6 @@ for(let k=0;k<22;k++){
   c.appendChild(s)
 }
 
-/* Ráfaga extra al abrir */
 function burstGoldDust(){
   for(let k=0;k<14;k++){
     const s=document.createElement('i'),z=3+Math.random()*4;
